@@ -1,4 +1,4 @@
-## First Time Setup Instructions, [Updated for HYKU Configurator v0.4](https://github.com/sssata/HYKU/releases/tag/v0.4)
+## First Time Setup Instructions. Updated for v0.5
 1. Download HYKU_Configurator.exe from [here](https://github.com/sssata/HYKU/releases/tag/v0.5).
 2. Plug in tablet with a USB-C cable. The LED should light up in a bright rainbow.
 3. Deactivate tablet by holding down the keyswitchs for 1 second. The LED should turn blue.
@@ -7,7 +7,7 @@
 6. After Update completes, the tablet will need to be re-calibrated.
 7. To Calibrate, position arm in a straight line as shown in image and press calibrate.
   ![image](https://user-images.githubusercontent.com/18311413/155939804-962d640f-8cda-495e-b61e-4f19291ad3b4.png)
-2. Reactivate tablet by holding down the keyswitchs for 1 second. The LED should turn bright rainbow.
+2. Reactivate tablet by holding down the keyswitch for 1 second. The LED should turn bright rainbow.
 
 
 ## Configurator Usage Instructions
